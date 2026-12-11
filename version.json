@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6.0",
-  "changelog": "Pencarian YouTube Music, chart trending Indonesia, dan perbaikan pemutaran.",
-  "apkUrl": "https://github.com/rekiz777/pulse-music/releases/download/v1.6.0/PulseMusic-v1.6.0.apk"
+  "versionCode": 8,
+  "versionName": "1.7.0",
+  "changelog": "Startup dan tampilan dibuat lebih ringan; gambar dan kategori dimuat bertahap, dengan animasi singkat.",
+  "apkUrl": "https://github.com/rekiz777/pulse-music/releases/download/v1.7.0/PulseMusic-v1.7.0.apk"
 }
 
 
