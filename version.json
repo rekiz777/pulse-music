@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7.0",
-  "changelog": "Startup dan tampilan dibuat lebih ringan; gambar dan kategori dimuat bertahap, dengan animasi singkat.",
-  "apkUrl": "https://github.com/rekiz777/pulse-music/releases/download/v1.7.0/PulseMusic-v1.7.0.apk"
+  "versionCode": 9,
+  "versionName": "1.8.0",
+  "changelog": "Perbaikan startup Trending dan pemutaran: cache offline, pemutar tidak membuang ketukan awal, ekstraksi berjalan di latar, dan error terlihat.",
+  "apkUrl": "https://github.com/rekiz777/pulse-music/releases/download/v1.8.0/PulseMusic-v1.8.0.apk"
 }
 
 
