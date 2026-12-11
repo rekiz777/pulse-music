@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8.0",
-  "changelog": "Perbaikan startup Trending dan pemutaran: cache offline, pemutar tidak membuang ketukan awal, ekstraksi berjalan di latar, dan error terlihat.",
-  "apkUrl": "https://github.com/rekiz777/pulse-music/releases/download/v1.8.0/PulseMusic-v1.8.0.apk"
+  "versionCode": 10,
+  "versionName": "1.9.0",
+  "changelog": "Scroll lebih ringan; jika stream gagal, aplikasi mencari hingga empat hasil lagu serupa di YouTube.",
+  "apkUrl": "https://github.com/rekiz777/pulse-music/releases/download/v1.9.0/PulseMusic-v1.9.0.apk"
 }
 
 
